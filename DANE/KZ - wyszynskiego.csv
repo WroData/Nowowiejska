@@ -1,0 +1,5 @@
+﻿ID;nazwa;kierunek;pora dnia;autobusy;Liczba;adnotacja;Przystanek
+19;Tramwaje;Wschód -> Zachód;szczyt poranny [7:00 - 9:59];1, 76;29;1 - 15, 76 - 15;Wyszyńskiego
+19;Tramwaje;Wschód -> Zachód;szczyt popołudniowy [15:00 - 17:59];1,  76;30;1 - 15, 76 - 15;Wyszyńskiego
+19;Autobusy;Wschód -> Zachód;szczyt poranny [7:00 - 9:59];;0;;
+19;Autobusy;Wschód -> Zachód;szczyt popołudniowy [15:00 - 17:59];;0;;
